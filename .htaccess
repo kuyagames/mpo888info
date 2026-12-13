@@ -8,21 +8,28 @@ Options -Indexes
 
 RewriteEngine On
 
-# --- 4. Akses langsung /index.php dari luar → 301 ke /resmi ---
-#     Pakai THE_REQUEST (request asli browser), bukan URI hasil
-#     rewrite, supaya rewrite internal ke index.php TIDAK loop.
+# ============================================================
+#  [SEMENTARA — 2026-12-13] Root "/" = homepage.
+#  /resmi & /index.php dialihkan 301 ke root.
+#  NANTI DI-REVERSE ke mode cloaked (uncomment blok di bawah).
+# ============================================================
+
+# Akses langsung /index.php → 301 ke / (root)
 RewriteCond %{THE_REQUEST} \s/+index\.php[\s?] [NC]
-RewriteRule ^ /resmi [R=301,L]
+RewriteRule ^ / [R=301,L]
 
-# --- 3. /resmi dan alias /mobile → rewrite internal ke index.php ---
-RewriteRule ^(resmi|mobile)/?$ index.php [L]
+# /resmi & alias /mobile → 301 ke /
+RewriteRule ^(resmi|mobile)/?$ / [R=301,L]
 
-# --- 2. Root dari HP/tablet → redirect 302 ke /resmi ---
-RewriteCond %{HTTP_USER_AGENT} (android|iphone|ipod|ipad|mobile|windows\sphone|blackberry|opera\smini|iemobile) [NC]
-RewriteRule ^$ /resmi [R=302,L]
+# Root "/" otomatis menyajikan index.php via DirectoryIndex (homepage).
 
-# --- 1. Root dari desktop → maintenance 503, URL tetap "/" ---
-RewriteRule ^$ maintenance.php [L]
+# --- ATURAN CLOAKED ASLI (untuk REVERSE nanti — JANGAN HAPUS) ---
+# RewriteCond %{THE_REQUEST} \s/+index\.php[\s?] [NC]
+# RewriteRule ^ /resmi [R=301,L]
+# RewriteRule ^(resmi|mobile)/?$ index.php [L]
+# RewriteCond %{HTTP_USER_AGENT} (android|iphone|ipod|ipad|mobile|windows\sphone|blackberry|opera\smini|iemobile) [NC]
+# RewriteRule ^$ /resmi [R=302,L]
+# RewriteRule ^$ maintenance.php [L]
 
 # ============================================================
 #  KEAMANAN
