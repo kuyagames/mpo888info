@@ -66,13 +66,12 @@ section{max-width:var(--maxw);margin:0 auto;padding:60px 20px}
 .stat .num{font-family:'Sora';font-weight:800;font-size:1.8rem;line-height:1;background:linear-gradient(135deg,var(--gold-soft),var(--purple-soft));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 16px rgba(168,85,247,.35));transition:transform .3s ease}
 .stat:hover .num{transform:scale(1.09)}
 .stat .lbl{font-size:.68rem;font-weight:600;color:var(--muted);letter-spacing:.5px;margin-top:7px;text-transform:uppercase}
-.hero-stage{position:relative}
 .hero-img-box{border-radius:28px;overflow:hidden;border:1px solid var(--glass-brd);line-height:0}
 .hero-img-box img{width:100%;height:auto;display:block}
-.hero-cta-over{position:absolute;left:28px;top:65%;transform:translateY(-50%);z-index:3;margin:0}
-.stats.stats-over{position:absolute;left:16px;right:16px;bottom:16px;z-index:3;margin:0;background:linear-gradient(160deg,rgba(45,24,78,.86),rgba(14,9,24,.9))}
+.hero-actions{margin-top:18px;display:flex;flex-direction:column;gap:14px}
+.hero-actions .hero-cta{margin-top:0;justify-content:center}
+.stats.stats-over{margin:0;background:linear-gradient(160deg,rgba(45,24,78,.86),rgba(14,9,24,.9))}
 .stats.stats-over .stat .num{background:linear-gradient(135deg,#ffb24d,#f97316);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;filter:drop-shadow(0 0 12px rgba(249,115,22,.5))}
-@media(max-width:640px){.hero-overlays{display:contents}.hero-cta-over{position:absolute;left:10px;bottom:10px;z-index:3;transform:none;margin:0;display:flex;flex-direction:column;align-items:flex-start;flex-wrap:nowrap;gap:5px;max-width:45%}.hero-cta-over .btn{padding:5px 9px;font-size:.6rem;border-radius:7px;gap:3px;white-space:nowrap}.stats.stats-over{position:absolute;right:10px;left:auto;bottom:10px;z-index:3;transform:none;margin:0;width:46%;max-width:162px;border-radius:9px;background:linear-gradient(160deg,rgba(45,24,78,.92),rgba(14,9,24,.95))}.stats.stats-over .stat{padding:5px 2px}.stats.stats-over .stat .num{font-size:.88rem}.stats.stats-over .stat .lbl{font-size:.4rem;margin-top:2px;letter-spacing:.1px}}
 .article{margin-top:40px;background:rgba(20,13,34,.45);border:1px solid var(--glass-brd);border-radius:var(--radius);padding:30px 32px;backdrop-filter:blur(8px)}
 .article h2{font-size:1.5rem;margin-bottom:14px}
 .article p{color:var(--muted);margin-bottom:12px}
