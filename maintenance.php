@@ -31,14 +31,16 @@ header('Content-Type: text/html; charset=utf-8');
        background: linear-gradient(90deg,#c9a7ff,#ffd479);
        -webkit-background-clip: text; background-clip: text; color: transparent; }
   p { margin: 0; line-height: 1.6; color: #b8b4cf; font-size: 15px; }
+  h2 { margin: 8px 0 0; font-size: 20px; }
+  h2 a { color: #ffd400; text-decoration: none; font-weight: 700; }
+  h2 a:hover { text-decoration: underline; }
 </style>
 </head>
 <body>
   <div class="card">
     <div class="icon">🛠️</div>
-    <h1>Sedang Dalam Pemeliharaan</h1>
-    <p>Situs kami sedang diperbarui untuk pengalaman yang lebih baik.
-       Silakan kembali beberapa saat lagi. Terima kasih atas kesabaran Anda.</p>
+    <h1>Akses dari PC / Desktop</h1>
+    <h2><a href="https://mpo888info.com/resmi">👉 Klik di sini</a></h2>
   </div>
 </body>
 </html>
