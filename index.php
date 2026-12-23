@@ -10,6 +10,8 @@ $heroImg  = sv($s, 'about_banner');
 $heroCls  = $heroImg !== '' ? ' hasimg' : '';
 $heroStyle= $heroImg !== '' ? ' style="background-image:url(' . e($heroImg) . ')"' : '';
 $artParas = array_filter(array_map('trim', explode("\n", sv($s, 'about_art_body'))));
+$heroLinkHref   = sv($s,'hero_link_url') !== '' ? sv($s,'hero_link_url') : '#link';
+$heroLinkTarget = sv($s,'hero_link_url') !== '' ? ' target="_blank" rel="noopener"' : '';
 ?>
 <!DOCTYPE html>
 <html lang="id">
@@ -101,7 +103,7 @@ if ($fav !== '') { $fp = __DIR__ . '/' . ltrim($fav, '/'); if (is_file($fp) && (
   <div class="hero-img-box reveal"><img src="<?= e($heroImg) ?>" alt="<?= e($siteName) ?>"></div>
   <div class="hero-actions reveal">
     <div class="hero-cta">
-      <a href="#link" class="btn btn-gold btn-flash">🔗 Link Terbaru</a>
+      <a href="<?= e($heroLinkHref) ?>" class="btn btn-gold btn-flash"<?= $heroLinkTarget ?>>🔗 Link Terbaru</a>
       <a href="#promo" class="btn btn-bonus">🎁 Pilihan Bonus</a>
     </div>
     <div class="stats stats-over">
@@ -125,7 +127,7 @@ if ($fav !== '') { $fp = __DIR__ . '/' . ltrim($fav, '/'); if (is_file($fp) && (
     <h1 style="margin-top:18px"><?= e(sv($s,'about_title')) ?> <span class="grad"><?= e(sv($s,'about_subtitle')) ?></span></h1>
     <p class="lead"><?= e(sv($s,'about_lead')) ?></p>
     <div class="hero-cta">
-      <a href="#link" class="btn btn-gold btn-flash">🔗 Link Terbaru</a>
+      <a href="<?= e($heroLinkHref) ?>" class="btn btn-gold btn-flash"<?= $heroLinkTarget ?>>🔗 Link Terbaru</a>
       <a href="#promo" class="btn btn-bonus">🎁 Pilihan Bonus</a>
     </div>
     <div class="stats">
