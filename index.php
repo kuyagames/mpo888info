@@ -103,7 +103,7 @@ if ($fav !== '') { $fp = __DIR__ . '/' . ltrim($fav, '/'); if (is_file($fp) && (
   <div class="hero-img-box reveal"><img src="<?= e($heroImg) ?>" alt="<?= e($siteName) ?>"></div>
   <div class="hero-actions reveal">
     <div class="hero-cta">
-      <a href="<?= e($heroLinkHref) ?>" class="btn btn-gold btn-flash"<?= $heroLinkTarget ?>>🔗 Link Terbaru</a>
+      <a href="<?= e($heroLinkHref) ?>" class="link-card hero-linkcard btn-flash"<?= $heroLinkTarget ?>><div class="lc-left"><span class="lc-ic">🔗</span><div><div class="lc-t">Link Terbaru</div><div class="live"><span class="pdot"></span>Klik di sini</div></div></div><span class="go">&#8599;</span></a>
       <a href="#promo" class="btn btn-bonus">🎁 Pilihan Bonus</a>
     </div>
     <div class="stats stats-over">
@@ -127,7 +127,7 @@ if ($fav !== '') { $fp = __DIR__ . '/' . ltrim($fav, '/'); if (is_file($fp) && (
     <h1 style="margin-top:18px"><?= e(sv($s,'about_title')) ?> <span class="grad"><?= e(sv($s,'about_subtitle')) ?></span></h1>
     <p class="lead"><?= e(sv($s,'about_lead')) ?></p>
     <div class="hero-cta">
-      <a href="<?= e($heroLinkHref) ?>" class="btn btn-gold btn-flash"<?= $heroLinkTarget ?>>🔗 Link Terbaru</a>
+      <a href="<?= e($heroLinkHref) ?>" class="link-card hero-linkcard btn-flash"<?= $heroLinkTarget ?>><div class="lc-left"><span class="lc-ic">🔗</span><div><div class="lc-t">Link Terbaru</div><div class="live"><span class="pdot"></span>Klik di sini</div></div></div><span class="go">&#8599;</span></a>
       <a href="#promo" class="btn btn-bonus">🎁 Pilihan Bonus</a>
     </div>
     <div class="stats">
