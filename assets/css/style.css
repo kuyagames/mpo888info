@@ -142,7 +142,7 @@ section{max-width:var(--maxw);margin:0 auto;padding:60px 20px}
 .live{display:inline-flex;align-items:center;gap:6px;font-size:.72rem;color:#4ade80;font-weight:600}
 .live .pdot{width:7px;height:7px;border-radius:50%;background:#4ade80;box-shadow:0 0 8px #4ade80;animation:pulseGlow 1.6s infinite}
 /* Link-card ke-1: warna menu (ungu-emas) + zoom in-out */
-.link-grid .link-card:nth-child(1){background:linear-gradient(135deg,#ffe680,#ffcf33);border-color:rgba(255,210,80,.6);box-shadow:0 10px 30px rgba(255,200,40,.35);animation:linkZoom 1.8s ease-in-out infinite}
+.link-grid .link-card:nth-child(1){background:linear-gradient(135deg,#ffe680,#00e0ff);border-color:rgba(255,210,80,.6);box-shadow:0 10px 30px rgba(255,200,40,.35);animation:linkZoom 1.8s ease-in-out infinite}
 .link-grid .link-card:nth-child(1) .lc-t,.link-grid .link-card:nth-child(1) .live,.link-grid .link-card:nth-child(1) .go{color:#140b22}
 .link-grid .link-card:nth-child(1) .live .pdot{background:#140b22;box-shadow:0 0 8px rgba(20,11,34,.5)}
 @keyframes linkZoom{0%,100%{transform:scale(1)}50%{transform:scale(1.045)}}
