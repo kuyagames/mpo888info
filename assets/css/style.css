@@ -127,7 +127,7 @@ section{max-width:var(--maxw);margin:0 auto;padding:60px 20px}
 @property --ang{syntax:'<angle>';initial-value:0deg;inherits:false}
 @keyframes spinAng{to{--ang:360deg}}
 @keyframes scanSweep{to{transform:translateX(320%) skewX(-18deg)}}
-.link-card{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px 22px;border-radius:16px;border:1px solid rgba(255,210,80,.45);background:var(--linkcard-bg);position:relative;overflow:hidden;z-index:1;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.link-card{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px 22px;border-radius:16px;border:1px solid rgba(192,132,252,.14);background:rgba(16,11,26,.72);position:relative;overflow:hidden;z-index:1;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
 .link-card .beam{position:absolute;inset:-1px;border-radius:17px;padding:1.7px;pointer-events:none;z-index:0;background:conic-gradient(from var(--ang),transparent 0 56%,var(--gold-soft) 75%,#ffffff 84%,var(--purple-soft) 94%,transparent);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:spinAng 4.5s linear infinite}
 .link-card .scan{position:absolute;top:0;left:0;width:55%;height:100%;z-index:1;pointer-events:none;background:linear-gradient(115deg,transparent,rgba(251,191,36,.20),transparent);transform:translateX(-180%) skewX(-18deg);opacity:0}
 .link-card .lc-left,.link-card .go{position:relative;z-index:2}
@@ -141,8 +141,6 @@ section{max-width:var(--maxw);margin:0 auto;padding:60px 20px}
 .link-card:hover .go{transform:translateX(5px)}
 .live{display:inline-flex;align-items:center;gap:6px;font-size:.72rem;color:#4ade80;font-weight:600}
 .live .pdot{width:7px;height:7px;border-radius:50%;background:#4ade80;box-shadow:0 0 8px #4ade80;animation:pulseGlow 1.6s infinite}
-.link-card .lc-t,.link-card .live,.link-card .go{color:#140b22}
-.link-card .live .pdot{background:#0a3d14;box-shadow:0 0 8px rgba(10,61,20,.6)}
 /* Link-card ke-1: warna menu (ungu-emas) + zoom in-out */
 .link-grid .link-card:nth-child(1){background:var(--linkcard-bg);border-color:rgba(255,210,80,.6);box-shadow:0 10px 30px rgba(255,200,40,.35);animation:linkZoom 1.8s ease-in-out infinite}
 .link-grid .link-card:nth-child(1) .lc-t,.link-grid .link-card:nth-child(1) .live,.link-grid .link-card:nth-child(1) .go{color:#140b22}
