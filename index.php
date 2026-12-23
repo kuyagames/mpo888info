@@ -102,19 +102,16 @@ if ($fav !== '') { $fp = __DIR__ . '/' . ltrim($fav, '/'); if (is_file($fp) && (
   <?php elseif ($heroImg !== ''): ?>
   <?php /* Gambar; di bawahnya CTA lalu stats-over (flow, auto-adjust); eyebrow/H1/lead di bawah */ ?>
   <div class="hero-img-box reveal"><img src="<?= e($heroImg) ?>" alt="<?= e($siteName) ?>"></div>
-  <div class="hero-actions reveal">
-    <div class="stats stats-over">
-      <?php foreach ($stats as $st): ?>
-        <div class="stat"><div class="num"><?= e($st['num']) ?></div><div class="lbl"><?= e($st['label']) ?></div></div>
-      <?php endforeach; ?>
-    </div>
-  </div>
-
   <div id="link" class="reveal" style="margin-top:28px">
     <div class="sec-head">
       <span class="eyebrow"><?= e(sv($s,'menu2','INFO LINK')) ?></span>
       <h2>Daftar <span class="grad">Link &amp; Kontak</span> Resmi</h2>
       <p>Untuk menghindari akses url yang bisa terblokir maka anda dapat selalu mengunjungi situs ini untuk melihat daftar link resmi situs mpo888. Selain itu terdapat juga kontak admin mpo888 aktif 24 jam yang dapat anda hubungi saat memerlukan bantuan.</p>
+    </div>
+    <div class="stats stats-over" style="margin-top:22px">
+      <?php foreach ($stats as $st): ?>
+        <div class="stat"><div class="num"><?= e($st['num']) ?></div><div class="lbl"><?= e($st['label']) ?></div></div>
+      <?php endforeach; ?>
     </div>
     <div class="links-wrap d1" style="margin-top:24px">
       <div class="aurora"></div>
