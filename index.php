@@ -137,17 +137,7 @@ if ($fav !== '') { $fp = __DIR__ . '/' . ltrim($fav, '/'); if (is_file($fp) && (
   </article>
 </section>
 
-<!-- SECTION 2 — BONUS -->
-<section id="promo">
-  <div class="sec-head reveal">
-    <span class="eyebrow"><?= e(sv($s,'menu1','INFO PROMO')) ?></span>
-    <h2>Promo Bonus <span class="grad">Pilihan Terbaik</span></h2>
-    <p>Mpo888 menyediakan macam promo bonus terbaik seperti bonus member baru, bonus harian, bonus mingguan, hingga extra bonus. Di bawah ini merupakan daftar promo bonus pilihan terbaik yang wajib di coba saat anda bermain di situs mpo888.</p>
-  </div>
-  <?php foreach ($groups as $g) echo render_group($g); ?>
-</section>
-
-<!-- SECTION 3 — INFO LINK -->
+<!-- SECTION — INFO LINK -->
 <section id="link">
   <div class="links-wrap reveal d1">
     <div class="aurora"></div>
@@ -161,6 +151,17 @@ if ($fav !== '') { $fp = __DIR__ . '/' . ltrim($fav, '/'); if (is_file($fp) && (
     <p>Untuk menghindari akses url yang bisa terblokir maka anda dapat selalu mengunjungi situs ini untuk melihat daftar link resmi situs mpo888. Selain itu terdapat juga kontak admin mpo888 aktif 24 jam yang dapat anda hubungi saat memerlukan bantuan.</p>
   </div>
 </section>
+
+<!-- SECTION — BONUS -->
+<section id="promo">
+  <div class="sec-head reveal">
+    <span class="eyebrow"><?= e(sv($s,'menu1','INFO PROMO')) ?></span>
+    <h2>Promo Bonus <span class="grad">Pilihan Terbaik</span></h2>
+    <p>Mpo888 menyediakan macam promo bonus terbaik seperti bonus member baru, bonus harian, bonus mingguan, hingga extra bonus. Di bawah ini merupakan daftar promo bonus pilihan terbaik yang wajib di coba saat anda bermain di situs mpo888.</p>
+  </div>
+  <?php foreach ($groups as $g) echo render_group($g); ?>
+</section>
+
 
 <footer>
   <div class="fbrand"><?= e(sv($s,'site_name','NAMA')) ?><span style="color:var(--gold-soft)"><?= e(sv($s,'site_accent','SITUS')) ?></span></div>
